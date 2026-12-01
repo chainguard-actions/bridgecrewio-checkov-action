@@ -1,4 +1,0 @@
-# Checkov configuration file for testing
-soft-fail: true
-output: cli
-log-level: WARNING
